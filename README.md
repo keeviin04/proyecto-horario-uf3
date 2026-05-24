@@ -1,6 +1,6 @@
 # Horarios UF3
 
-Aplicación web para la gestión de horarios personales del departamento UF3.
+Aplicación web para la gestión de horarios personales del departamento UF3 (PRIMER PROTOTIPO).
 Permite registrar profesores, aulas, asignaturas y grupos, definir asignaciones
 horarias con detección automática de solapamientos, y consultar el horario
 desde varias vistas (semanal, por profesor, por aula, por grupo).
